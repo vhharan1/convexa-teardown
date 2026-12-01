@@ -128,10 +128,10 @@
 
   <h2>The problem</h2>
   <p>Convexa is a conversational execution agent - an AI chat agent, in the term most people use - that a company embeds on its website to talk to its visitors, whether it sells to consumers or to other businesses. It does not just answer questions: it qualifies a lead, writes the result back to the CRM, and hands off scheduling, inside one conversation.</p>
-  <p>When I took it over it was positioned as a "RAG knowledge chatbot": upload documents, get a bot that answers from them. That category is crowded, it is commoditising fast, and its buyers churn the moment a cheaper option ships. The two competitors we lost deals to both had a specific, repeated complaint in their public reviews: the bot confidently makes things up.</p>
+  <p>I built it from the word go, and the first version was a RAG chatbot: upload documents, get a bot that answers from them. That category is crowded, it is commoditising fast, and its buyers churn the moment a cheaper option ships. The two competitors we lost deals to both had a specific, repeated complaint in their public reviews: the bot confidently makes things up.</p>
   <p>So I made two bets:</p>
   <ol>
-    <li><b>Reposition from "answers questions" to "finishes a job."</b> Qualify, sync, hand off - a measurable outcome, not a transcript.</li>
+    <li><b>Move from "answers questions" to "finishes a job."</b> Qualify, sync, hand off - a measurable outcome, not a transcript.</li>
     <li><b>Make not-hallucinating the wedge.</b> Turn the thing customers complain about into the thing we were unambiguously best at.</li>
   </ol>
   <p>Everything below follows from those two bets.</p>
@@ -331,7 +331,7 @@
   <p>This is the least glamorous part of the system and the one that let me change a shared module without holding my breath.</p>
 
   <h2>Decision: onboarding is functional questions, not prompt writing</h2>
-  <p>The version I inherited had an eight-step configuration wizard. Most people did not finish it. I cut it to a single intent-capture screen - the admin picks what the assistant should do, and reaches a clear picture of the assistant's scope in under four clicks. Everything the old wizard asked is still asked, later, in context, with a working assistant already in front of the user to react to. I benchmarked 16 competitor onboarding flows before settling on this; the ones that converted best all deferred configuration until after first value.</p>
+  <p>The first version had an eight-step configuration wizard. Most people did not finish it. I cut it to a single intent-capture screen - the admin picks what the assistant should do, and reaches a clear picture of the assistant's scope in under four clicks. Everything the old wizard asked is still asked, later, in context, with a working assistant already in front of the user to react to. I benchmarked 16 competitor onboarding flows before settling on this; the ones that converted best all deferred configuration until after first value.</p>
 
   <h2>Decision: price on the outcome, and only gate the outcome</h2>
   <p>Pricing is three self-serve tiers plus a custom Enterprise tier, billed <b>per conversation, not per seat</b> - unlimited teammates share one workspace. A $1 trial gives the full entry plan for 14 days.</p>
@@ -485,7 +485,7 @@
   </ol>
 
   <h2>What I owned</h2>
-  <p>Repositioning and the platform's system-prompt architecture; the guardrail precedence and validation model; the eval suite; onboarding; the latency and cost work (knowledge-base migration, context bounding, prompt caching, streaming); the per-message runtime (input checks, query rewrite, hybrid retrieval and rerank, output grounding check); model selection, unit economics, and the multi-vendor failover design; pricing, packaging, and the product-led growth motion; the go-to-market source of truth (competitor matrix, ICP, positioning, launch plan); and the CRM integration spec. Team: cross-functional, engineering and design, at a pre-Series-A company.</p>
+  <p>The move from RAG chatbot to agent and the platform's system-prompt architecture; the guardrail precedence and validation model; the eval suite; onboarding; the latency and cost work (knowledge-base migration, context bounding, prompt caching, streaming); the per-message runtime (input checks, query rewrite, hybrid retrieval and rerank, output grounding check); model selection, unit economics, and the multi-vendor failover design; pricing, packaging, and the product-led growth motion; the go-to-market source of truth (competitor matrix, ICP, positioning, launch plan); and the CRM integration spec. Team: cross-functional, engineering and design, at a pre-Series-A company.</p>
 
   <footer>
     Hariharan V (Hari) &middot; <a href="https://linkedin.com/in/vhharan1">linkedin.com/in/vhharan1</a> &middot; <a href="https://haribuilds.com/">haribuilds.com</a> &middot; <a href="https://app.convexa.nagent.ai/">Convexa live</a>
